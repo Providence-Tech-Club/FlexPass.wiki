@@ -1,16 +1,5 @@
 # PCHS Flexpass
 
-- [PCHS Flex Pass](#pchs-flexpass)
-  - [Setup Project](#setup-project)
-    - [Prerequisites](#prerequisites)
-    - [Notes](#notes)
-    - [Setup](#setup)
-    - [Database Migrations](#database-migrations)
-  - [Running The Project](#running-the-project)
-    - [Run the database](#run-the-database)
-    - [Run the website](#run-the-website)
-  - [Running Tests](#running-tests)
-
 ## Setup Project
 
 ### Prerequisites
