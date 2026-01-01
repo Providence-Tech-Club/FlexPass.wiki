@@ -5,7 +5,7 @@
 ### Prerequisites
 
 - `docker` (https://docs.docker.com/compose/install/)
-Used to easy run PostgreSQL consistently for testing.
+Used to easy run PostgreSQL & Redis for running in development.
 
 - `uv` (https://docs.astral.sh/uv/getting-started/installation/)
 Replaces default python package manager (pip) with a more consistent one.
